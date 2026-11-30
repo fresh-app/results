@@ -1,9 +1,9 @@
 {
   "generator": "fresh-remix-app",
-  "size": 107153862,
+  "size": 107153878,
   "timing": {
-    "startTime": "2026-11-29T05:40:55.467Z",
-    "finishTime": "2026-11-29T05:41:10.807Z"
+    "startTime": "2026-11-30T06:17:10.353Z",
+    "finishTime": "2026-11-30T06:17:24.455Z"
   },
   "log": [
     "node@factory:/workspace$ bash -exc 'pnpm create react-router fresh-app --no-git-init --no-install\r",
@@ -13,8 +13,8 @@
     "+ pnpm create react-router fresh-app --no-git-init --no-install\r",
     "Packages are hard linked from the content-addressable store to the virtual store.\r",
     "  Content-addressable store is at: /pnpm-bin/store/v11\r",
-    "  Virtual store is at:             ../home/node/.cache/pnpm/dlx/515dc5b3f82bc6c3373bb3f91aa378b1/mx1ev3ta-l/node_modules/.pnpm\r",
-    ".../mx1ev3ta-l                           | Progress: resolved \u001b[96m68\u001b[0m, reused \u001b[96m1\u001b[0m, downloaded \u001b[96m67\u001b[0m, added \u001b[96m68\u001b[0m, done\r",
+    "  Virtual store is at:             ../home/node/.cache/pnpm/dlx/515dc5b3f82bc6c3373bb3f91aa378b1/mx2vlk3t-l/node_modules/.pnpm\r",
+    ".../mx2vlk3t-l                           | Progress: resolved \u001b[96m68\u001b[0m, reused \u001b[96m1\u001b[0m, downloaded \u001b[96m67\u001b[0m, added \u001b[96m68\u001b[0m, done\r",
     "\r",
     "\u001b[96mdependencies:\r",
     "\u001b[32m+\u001b[0m create-react-router \u001b[90m8.5.3\r",
@@ -27,7 +27,7 @@
     "\r",
     "\u001b[39;47m \u001b[30mskill\u001b[39m \u001b[0m  Include the React Router agent skill?\u001b[2m (recommended)\r",
     "\u001b[0m         \u001b[32m●\u001b[0m Yes \u001b[2m ○ No \r",
-    "\u001b[0mDone in 982ms using pnpm v12.23.0\r",
+    "\u001b[0mDone in 952ms using pnpm v12.23.0\r",
     "+ cd fresh-app\r",
     "+ corepack use pnpm@latest\r",
     "Installing pnpm@12.23.0 in the project...\r",
@@ -74,7 +74,7 @@
     "build/client/assets/\u001b[36;22mjsx-runtime-8t6Bcf3b.js   \u001b[39;1;2m124.31 kB\u001b[22m │ gzip: 40.73 kB\r",
     "build/client/assets/\u001b[36;22mentry.client-VG0dkUaa.js  \u001b[39;1;2m222.53 kB\u001b[22m │ gzip: 69.65 kB\r",
     "\r",
-    "\u001b[32;22m✓ built in 228ms\r",
+    "\u001b[32;22m✓ built in 309ms\r",
     "\u001b[36mvite v8.4.0 \u001b[32mbuilding ssr environment for production...\r",
     "✓\u001b[0m 10 modules transformed.\r",
     "\r",
@@ -90,17 +90,17 @@
     "build/server/assets/\u001b[35;22mserver-build-w3SWnYCO.css  \u001b[39;1;2m 8.06 kB\u001b[22m │ gzip: 2.50 kB\r",
     "build/server/\u001b[36;22mindex.js                          \u001b[39;1;2m11.30 kB\u001b[22m │ gzip: 4.14 kB\r",
     "\r",
-    "\u001b[32;22m✓ built in 52ms\r",
+    "\u001b[32;22m✓ built in 76ms\r",
     "\u001b[0mFinished running generator.\r",
     "node@factory:/workspace$ cd /workspace/fresh-app\r",
     "node@factory:/workspace/fresh-app$ pnpm start\r",
     "$ react-router-serve ./build/server/index.js\r",
-    "[react-router-serve] http://localhost:3000 (http://10.1.0.10:3000)\r",
-    "GET / 200 - - 36.799 ms\r",
-    "GET / 200 - - 4.523 ms\u001b[1B\u001b[22D"
+    "[react-router-serve] http://localhost:3000 (http://10.1.0.206:3000)\r",
+    "GET / 200 - - 53.666 ms\r",
+    "GET / 200 - - 8.111 ms\u001b[1B\u001b[22D"
   ],
   "description": "Fresh React Router app (Remix successor), with TypeScript, automatically generated everyday with \"pnpm create react-router\"",
-  "buildUrl": "https://github.com/fresh-app/factory/actions/runs/46230032670",
+  "buildUrl": "https://github.com/fresh-app/factory/actions/runs/46364743260",
   "frameworkUrl": "https://reactrouter.com/",
   "frameworkDocumentationUrl": "https://reactrouter.com/start/framework/installation"
 }
