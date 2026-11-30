@@ -1,9 +1,9 @@
 {
   "generator": "fresh-playwright-project",
-  "size": 22124059,
+  "size": 22124043,
   "timing": {
-    "startTime": "2026-11-29T05:40:53.709Z",
-    "finishTime": "2026-11-29T05:42:01.103Z"
+    "startTime": "2026-11-30T06:14:47.062Z",
+    "finishTime": "2026-11-30T06:15:52.357Z"
   },
   "log": [
     "Unpacking librav1e0:amd64 (0.5.1-6) ...\r",
@@ -438,8 +438,8 @@
     "Preparing to unpack .../208-libavahi-client3_0.8-10+deb12u1_amd64.deb ...\r",
     "Unpacking libavahi-client3:amd64 (0.8-10+deb12u1) ...\r",
     "Selecting previously unselected package libcups2:amd64.\r",
-    "Preparing to unpack .../209-libcups2_2.4.2-3+deb12u9_amd64.deb ...\r",
-    "Unpacking libcups2:amd64 (2.4.2-3+deb12u9) ...\r",
+    "Preparing to unpack .../209-libcups2_2.4.2-3+deb12u10_amd64.deb ...\r",
+    "Unpacking libcups2:amd64 (2.4.2-3+deb12u10) ...\r",
     "Selecting previously unselected package libxcomposite1:amd64.\r",
     "Preparing to unpack .../210-libxcomposite1_1%3a0.4.5-1_amd64.deb ...\r",
     "Unpacking libxcomposite1:amd64 (1:0.4.5-1) ...\r",
@@ -1019,7 +1019,7 @@
     "Setting up libavutil57:amd64 (7:5.1.9-0+deb12u1) ...\r",
     "Setting up libegl-mesa0:amd64 (22.3.6-1+deb12u2) ...\r",
     "Setting up libswresample4:amd64 (7:5.1.9-0+deb12u1) ...\r",
-    "Setting up libcups2:amd64 (2.4.2-3+deb12u9) ...\r",
+    "Setting up libcups2:amd64 (2.4.2-3+deb12u10) ...\r",
     "Setting up libegl1:amd64 (1.6.0-1) ...\r",
     "Setting up libpostproc56:amd64 (7:5.1.9-0+deb12u1) ...\r",
     "Setting up libavcodec59:amd64 (7:5.1.9-0+deb12u1) ...\r",
@@ -1102,16 +1102,16 @@
     "\r",
     "\u001b[33mAvailable on:\r",
     "\u001b[0m  http://127.0.0.1:\u001b[32m8080\r",
-    "\u001b[0m  http://10.1.0.137:\u001b[32m8080\r",
+    "\u001b[0m  http://10.1.0.55:\u001b[32m8080\r",
     "\u001b[0m  http://172.17.0.1:\u001b[32m8080\r",
     "\u001b[0mHit CTRL-C to stop the server\r",
     "\r",
-    "[2026-11-29T05:41:56.114Z]  \"\u001b[36mGET\u001b[0m \u001b[36m/\u001b[0m\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.7778.96 Safari/537.36\"\r",
-    "[2026-11-29T05:41:56.808Z]  \"\u001b[36mGET\u001b[0m \u001b[36m/\u001b[0m\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.7778.96 Safari/537.36\"\r",
+    "[2026-11-30T06:15:47.413Z]  \"\u001b[36mGET\u001b[0m \u001b[36m/\u001b[0m\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.7778.96 Safari/537.36\"\r",
+    "[2026-11-30T06:15:48.092Z]  \"\u001b[36mGET\u001b[0m \u001b[36m/\u001b[0m\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.7778.96 Safari/537.36\"\r",
     ""
   ],
   "description": "Fresh Playwright Test project with TypeScript, automatically generated everyday with \"pnpm create playwright\"",
-  "buildUrl": "https://github.com/fresh-app/factory/actions/runs/46230032670",
+  "buildUrl": "https://github.com/fresh-app/factory/actions/runs/46364743260",
   "frameworkUrl": "https://playwright.dev/",
   "frameworkDocumentationUrl": "https://playwright.dev/docs/intro"
 }
