@@ -1,9 +1,9 @@
 {
   "generator": "fresh-remix-app",
-  "size": 107272349,
+  "size": 107272576,
   "timing": {
-    "startTime": "2026-12-03T23:49:13.075Z",
-    "finishTime": "2026-12-03T23:49:32.532Z"
+    "startTime": "2026-12-04T12:59:07.400Z",
+    "finishTime": "2026-12-04T12:59:21.383Z"
   },
   "log": [
     "node@factory:/workspace$ bash -exc 'pnpm create react-router fresh-app --no-git-init --no-install\r",
@@ -13,7 +13,7 @@
     "+ pnpm create react-router fresh-app --no-git-init --no-install\r",
     "Packages are hard linked from the content-addressable store to the virtual store.\r",
     "  Content-addressable store is at: /pnpm-bin/store/v11\r",
-    "  Virtual store is at:             ../home/node/.cache/pnpm/dlx/515dc5b3f82bc6c3373bb3f91aa378b1/mx87i584-a/node_modules/.pnpm\r",
+    "  Virtual store is at:             ../home/node/.cache/pnpm/dlx/515dc5b3f82bc6c3373bb3f91aa378b1/mx8zpval-a/node_modules/.pnpm\r",
     "Packages: \u001b[32m+68\u001b[0m (98% downloaded)\r",
     "\u001b[32m↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓+\r",
     "\r",
@@ -28,7 +28,7 @@
     "\r",
     "\u001b[39;47m \u001b[30mskill\u001b[39m \u001b[0m  Include the React Router agent skill?\u001b[2m (recommended)\r",
     "\u001b[0m         \u001b[32m●\u001b[0m Yes \u001b[2m ○ No \r",
-    "\u001b[0mDone in 1.2s using pnpm v12.26.0\r",
+    "\u001b[0mDone in 1s using pnpm v12.26.0\r",
     "+ cd fresh-app\r",
     "+ corepack use pnpm@latest\r",
     "Installing pnpm@12.26.0 in the project...\r",
@@ -58,7 +58,7 @@
     "build/client/assets/\u001b[36;22mjsx-runtime-8t6Bcf3b.js   \u001b[39;1;2m124.31 kB\u001b[22m │ gzip: 40.73 kB\r",
     "build/client/assets/\u001b[36;22mentry.client-VG0dkUaa.js  \u001b[39;1;2m222.53 kB\u001b[22m │ gzip: 69.65 kB\r",
     "\r",
-    "\u001b[32;22m✓ built in 218ms\r",
+    "\u001b[32;22m✓ built in 311ms\r",
     "\u001b[36mvite v8.4.1 \u001b[32mbuilding ssr environment for production...\r",
     "✓\u001b[0m 10 modules transformed.\r",
     "\r",
@@ -74,17 +74,17 @@
     "build/server/assets/\u001b[35;22mserver-build-w3SWnYCO.css  \u001b[39;1;2m 8.06 kB\u001b[22m │ gzip: 2.50 kB\r",
     "build/server/\u001b[36;22mindex.js                          \u001b[39;1;2m11.30 kB\u001b[22m │ gzip: 4.14 kB\r",
     "\r",
-    "\u001b[32;22m✓ built in 53ms\r",
+    "\u001b[32;22m✓ built in 62ms\r",
     "\u001b[0mFinished running generator.\r",
     "node@factory:/workspace$ cd /workspace/fresh-app\r",
     "node@factory:/workspace/fresh-app$ pnpm start\r",
     "$ react-router-serve ./build/server/index.js\r",
-    "[react-router-serve] http://localhost:3000 (http://10.1.1.189:3000)\r",
-    "GET / 200 - - 36.346 ms\r",
-    "GET / 200 - - 3.878 ms\u001b[1B\u001b[22D"
+    "[react-router-serve] http://localhost:3000 (http://10.1.0.29:3000)\r",
+    "GET / 200 - - 47.946 ms\r",
+    "GET / 200 - - 5.275 ms\u001b[1B\u001b[22D"
   ],
   "description": "Fresh React Router app (Remix successor), with TypeScript, automatically generated everyday with \"pnpm create react-router\"",
-  "buildUrl": "https://github.com/fresh-app/factory/actions/runs/47230487579",
+  "buildUrl": "https://github.com/fresh-app/factory/actions/runs/47339067305",
   "frameworkUrl": "https://reactrouter.com/",
   "frameworkDocumentationUrl": "https://reactrouter.com/start/framework/installation"
 }
