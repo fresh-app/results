@@ -1,9 +1,9 @@
 {
   "generator": "fresh-viteplus-lib",
-  "size": 213274025,
+  "size": 213272993,
   "timing": {
-    "startTime": "2026-12-03T23:48:46.736Z",
-    "finishTime": "2026-12-03T23:49:17.114Z"
+    "startTime": "2026-12-04T13:02:09.020Z",
+    "finishTime": "2026-12-04T13:02:38.982Z"
   },
   "log": [
     "node@factory:/workspace$ bash -exc 'curl -fsSL https://vite.plus | CI=true bash\r",
@@ -75,18 +75,14 @@
     "+ vp create vite:library --directory fresh-app --no-interactive\r",
     "\u001b[35m◇\u001b[0m Scaffolded \u001b[34mfresh-app\u001b[0m with TypeScript library\r",
     "\u001b[90m•\u001b[0m Node 26.14.0  pnpm 12.26.0\r",
-    "\u001b[32m✓\u001b[0m Dependencies installed in 1.9s\r",
+    "\u001b[32m✓\u001b[0m Dependencies installed in 1.6s\r",
     "\u001b[34m→\u001b[0m Next: \u001b[34mcd fresh-app && vp run\r",
     "\u001b[0m+ cd fresh-app\r",
     "+ vp install\r",
     "VITE+ - The Unified Toolchain for the Web\r",
     "\r",
-    "\r",
-    "\u001b[32m✓\u001b[0m Lockfile passes supply-chain policies\r",
-    "\u001b[32m✓\u001b[0m 1 project script ran: . prepare\r",
-    "\u001b[90m·\u001b[0m Lockfile is up to date, resolution step is skipped\r",
-    "\r",
-    "Done in 337ms using pnpm v12.26.0\r",
+    "Already up to date\r",
+    "Done in 2ms using pnpm v12.26.0\r",
     "+ pnpm add -D @typescript/native-preview\r",
     "Downloading @typescript/native-preview-linux-x64@7.0.0-dev.20260707.2: \u001b[96m9.66 MB\u001b[0m/\u001b[96m9.66 MB\u001b[0m, done\r",
     "Packages: \u001b[32m+2\u001b[0m (87% reused)\r",
@@ -97,7 +93,7 @@
     "\r",
     "\u001b[32m✓\u001b[0m Lockfile passes supply-chain policies\r",
     "\r",
-    "Done in 390ms using pnpm v12.26.0\r",
+    "Done in 395ms using pnpm v12.26.0\r",
     "+ vp pack\r",
     "VITE+ - The Unified Toolchain for the Web\r",
     "\r",
@@ -109,7 +105,7 @@
     "\u001b[34;24mℹ\u001b[0m \u001b[2mdist/\u001b[1;22mindex.mjs\u001b[0m    \u001b[2m0.07 kB\u001b[0m \u001b[2m│ gzip: 0.09 kB\r",
     "\u001b[34;22mℹ\u001b[0m \u001b[2mdist/\u001b[32;1;22mindex.d.mts\u001b[0m  \u001b[2m0.04 kB\u001b[0m \u001b[2m│ gzip: 0.06 kB\r",
     "\u001b[34;22mℹ\u001b[0m 2 files, total: 0.11 kB\r",
-    "\u001b[32m✔\u001b[0m Build complete in \u001b[32m210ms\r",
+    "\u001b[32m✔\u001b[0m Build complete in \u001b[32m121ms\r",
     "\u001b[0mFinished running generator.\r",
     "node@factory:/workspace$ cd /workspace/fresh-app/dist\r",
     "node@factory:/workspace/fresh-app/dist$ http-server\r",
@@ -129,14 +125,14 @@
     "\r",
     "\u001b[33mAvailable on:\r",
     "\u001b[0m  http://127.0.0.1:\u001b[32m8080\r",
-    "\u001b[0m  http://10.1.0.67:\u001b[32m8080\r",
+    "\u001b[0m  http://10.1.0.128:\u001b[32m8080\r",
     "\u001b[0m  http://172.17.0.1:\u001b[32m8080\r",
     "\u001b[0mHit CTRL-C to stop the server\r",
     "\r",
-    "[2026-12-03T23:49:12.045Z]  \"\u001b[36mGET\u001b[0m \u001b[36m/\u001b[0m\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.7778.96 Safari/537.36\"\r",
-    "[2026-12-03T23:49:12.873Z]  \"\u001b[36mGET\u001b[0m \u001b[36m/\u001b[0m\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.7778.96 Safari/537.36\"\r",
+    "[2026-12-04T13:02:34.285Z]  \"\u001b[36mGET\u001b[0m \u001b[36m/\u001b[0m\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.7778.96 Safari/537.36\"\r",
+    "[2026-12-04T13:02:34.781Z]  \"\u001b[36mGET\u001b[0m \u001b[36m/\u001b[0m\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.7778.96 Safari/537.36\"\r",
     ""
   ],
   "description": "Fresh Vite+ library, automatically generated everyday with \"vp create vite:library\"",
-  "buildUrl": "https://github.com/fresh-app/factory/actions/runs/47230487579"
+  "buildUrl": "https://github.com/fresh-app/factory/actions/runs/47339067305"
 }
