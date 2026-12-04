@@ -1,9 +1,9 @@
 {
   "generator": "fresh-vscode-extension",
-  "size": 66030176,
+  "size": 66073358,
   "timing": {
-    "startTime": "2026-12-03T23:51:38.877Z",
-    "finishTime": "2026-12-03T23:51:54.335Z"
+    "startTime": "2026-12-04T13:00:01.960Z",
+    "finishTime": "2026-12-04T13:00:18.841Z"
   },
   "log": [
     "node@factory:/workspace$ bash -exc 'mkdir -p yeoman_temp\r",
@@ -74,7 +74,7 @@
     "\u001b[32m✓\u001b[0m Lockfile passes supply-chain policies\r",
     "\u001b[90m·\u001b[0m Lockfile is up to date, resolution step is skipped\r",
     "\r",
-    "Done in 41ms using pnpm v12.26.0\r",
+    "Done in 47ms using pnpm v12.26.0\r",
     "+ pnpm exec yo code --quick --extensionType=ts --gitInit=false fresh-extension\r",
     "\r",
     "     _-----_     ╭──────────────────────────╮\r",
@@ -146,7 +146,7 @@
     "node@factory:/workspace$ \u001b[?2004h"
   ],
   "description": "Fresh VS Code extension, automatically generated everyday with \"yo code --extensionType=ts\"",
-  "buildUrl": "https://github.com/fresh-app/factory/actions/runs/47230487579",
+  "buildUrl": "https://github.com/fresh-app/factory/actions/runs/47339067305",
   "frameworkUrl": "https://code.visualstudio.com/api",
   "frameworkDocumentationUrl": "https://code.visualstudio.com/api/get-started/your-first-extension"
 }
