@@ -1,9 +1,9 @@
 {
   "generator": "fresh-solid-app-ts",
-  "size": 59437443,
+  "size": 59437778,
   "timing": {
-    "startTime": "2026-12-04T12:59:53.293Z",
-    "finishTime": "2026-12-04T13:00:11.937Z"
+    "startTime": "2026-12-05T06:06:06.418Z",
+    "finishTime": "2026-12-05T06:06:24.100Z"
   },
   "log": [
     "node@factory:/workspace$ bash -exc 'pnpx degit solidjs/templates/vanilla/basic fresh-app\r",
@@ -15,7 +15,7 @@
     "+ pnpx degit solidjs/templates/vanilla/basic fresh-app\r",
     "Packages are hard linked from the content-addressable store to the virtual store.\r",
     "  Content-addressable store is at: /pnpm-bin/store/v11\r",
-    "  Virtual store is at:             ../home/node/.cache/pnpm/dlx/06a4ec25c1111dc30b4a9b42ef692da7/mx8zqykp-a/node_modules/.pnpm\r",
+    "  Virtual store is at:             ../home/node/.cache/pnpm/dlx/06a4ec25c1111dc30b4a9b42ef692da7/mxa0eolu-a/node_modules/.pnpm\r",
     "Packages: \u001b[32m+1\u001b[0m (100% downloaded)\r",
     "\u001b[32m↓\r",
     "\r",
@@ -23,7 +23,7 @@
     "\u001b[32m+\u001b[0m degit \u001b[90m3.10.1\r",
     "\u001b[36m> cloned \u001b[1msolidjs/templates\u001b[22m#\u001b[1mHEAD\u001b[22m to fresh-app\r",
     "\r",
-    "\u001b[0mDone in 1.3s using pnpm v12.26.0\r",
+    "\u001b[0mDone in 863ms using pnpm v12.26.0\r",
     "+ cd fresh-app\r",
     "+ rm -f pnpm-lock.yaml\r",
     "+ corepack use pnpm@latest\r",
@@ -41,7 +41,7 @@
     "\u001b[36m  help: \u001b[0mRun \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.\r",
     "\r",
     "+ pnpm approve-builds --all\r",
-    "\u001b[90mnode_modules/.pnpm/esbuild@0.28.2/node_modules/\u001b[0mesbuild: Running postinstall script, done in 38ms\r",
+    "\u001b[90mnode_modules/.pnpm/esbuild@0.28.2/node_modules/\u001b[0mesbuild: Running postinstall script, done in 34ms\r",
     "Already up to date\r",
     "\r",
     "\u001b[32m✓\u001b[0m Lockfile passes supply-chain policies\r",
@@ -62,7 +62,7 @@
     "✓\u001b[0m 8 modules transformed.\r",
     "\u001b[2mdist/\u001b[32;22mindex.html                \u001b[39;1;2m0.44 kB\u001b[22m │ gzip: 0.29 kB\r",
     "dist/assets/\u001b[36;22mindex-7cFmF2oz.js  \u001b[39;1;2m7.06 kB\u001b[22m │ gzip: 2.94 kB\r",
-    "\u001b[32;22m✓ built in 248ms\r",
+    "\u001b[32;22m✓ built in 208ms\r",
     "\u001b[0mFinished running generator.\r",
     "node@factory:/workspace$ cd /workspace/fresh-app/dist\r",
     "node@factory:/workspace/fresh-app/dist$ http-server\r",
@@ -82,17 +82,17 @@
     "\r",
     "\u001b[33mAvailable on:\r",
     "\u001b[0m  http://127.0.0.1:\u001b[32m8080\r",
-    "\u001b[0m  http://10.1.0.180:\u001b[32m8080\r",
+    "\u001b[0m  http://10.1.0.232:\u001b[32m8080\r",
     "\u001b[0m  http://172.17.0.1:\u001b[32m8080\r",
     "\u001b[0mHit CTRL-C to stop the server\r",
     "\r",
-    "[2026-12-04T13:00:06.976Z]  \"\u001b[36mGET\u001b[0m \u001b[36m/\u001b[0m\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.7778.96 Safari/537.36\"\r",
-    "[2026-12-04T13:00:06.991Z]  \"\u001b[36mGET\u001b[0m \u001b[36m/assets/index-7cFmF2oz.js\u001b[0m\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.7778.96 Safari/537.36\"\r",
-    "[2026-12-04T13:00:07.715Z]  \"\u001b[36mGET\u001b[0m \u001b[36m/\u001b[0m\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.7778.96 Safari/537.36\"\r",
-    "[2026-12-04T13:00:07.725Z]  \"\u001b[36mGET\u001b[0m \u001b[36m/assets/index-7cFmF2oz.js\u001b[0m\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.7778.96 Safari/537.36\"\u001b[1B\u001b[55D"
+    "[2026-12-05T06:06:19.277Z]  \"\u001b[36mGET\u001b[0m \u001b[36m/\u001b[0m\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.7778.96 Safari/537.36\"\r",
+    "[2026-12-05T06:06:19.290Z]  \"\u001b[36mGET\u001b[0m \u001b[36m/assets/index-7cFmF2oz.js\u001b[0m\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.7778.96 Safari/537.36\"\r",
+    "[2026-12-05T06:06:19.891Z]  \"\u001b[36mGET\u001b[0m \u001b[36m/\u001b[0m\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.7778.96 Safari/537.36\"\r",
+    "[2026-12-05T06:06:19.903Z]  \"\u001b[36mGET\u001b[0m \u001b[36m/assets/index-7cFmF2oz.js\u001b[0m\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.7778.96 Safari/537.36\"\u001b[1B\u001b[55D"
   ],
   "description": "Fresh SolidJS app, automatically generated everyday with \"npx degit solidjs/templates/vanilla/basic\"",
-  "buildUrl": "https://github.com/fresh-app/factory/actions/runs/47339067305",
+  "buildUrl": "https://github.com/fresh-app/factory/actions/runs/47486750577",
   "frameworkUrl": "https://www.solidjs.com/",
   "frameworkDocumentationUrl": "https://www.solidjs.com/guides/getting-started"
 }
