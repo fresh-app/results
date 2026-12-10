@@ -1,9 +1,9 @@
 {
   "generator": "fresh-elysia-project",
-  "size": 12303186,
+  "size": 12303209,
   "timing": {
-    "startTime": "2026-12-09T09:43:26.377Z",
-    "finishTime": "2026-12-09T09:43:31.310Z"
+    "startTime": "2026-12-10T13:04:28.492Z",
+    "finishTime": "2026-12-10T13:04:32.824Z"
   },
   "log": [
     "node@factory:/workspace$ bash -exc 'curl -fsSL https://bun.sh/install | bash\r",
@@ -33,12 +33,12 @@
     "\u001b[32;22m+\u001b[0m \u001b[1mbun-types\u001b[22;2m@1.4.5\r",
     "\u001b[32;22m+\u001b[0m \u001b[1melysia\u001b[22;2m@1.4.32\r",
     "\r",
-    "\u001b[32;22m20\u001b[0m packages installed \u001b[2m[\u001b[1m358.00ms\u001b[22m]\r",
+    "\u001b[32;22m20\u001b[0m packages installed \u001b[2m[\u001b[1m298.00ms\u001b[22m]\r",
     "\r",
-    "[\u001b[1m362.00ms\u001b[22m]\u001b[0m \u001b[2mbun install\r",
+    "[\u001b[1m304.00ms\u001b[22m]\u001b[0m \u001b[2mbun install\r",
     "\r",
     "\r",
-    "[\u001b[1m833.00ms\u001b[22m]\u001b[0m \u001b[2mbun create elysia\r",
+    "[\u001b[1m791.00ms\u001b[22m]\u001b[0m \u001b[2mbun create elysia\r",
     "\r",
     "Come hang out in bun's Discord: https://bun.com/discord\r",
     "\r",
@@ -57,7 +57,7 @@
     "node@factory:/workspace$ \u001b[?2004h"
   ],
   "description": "Fresh Elysia project, automatically generated everyday with \"bun create elysia\"",
-  "buildUrl": "https://github.com/fresh-app/factory/actions/runs/48273314596",
+  "buildUrl": "https://github.com/fresh-app/factory/actions/runs/48551447895",
   "frameworkUrl": "https://elysiajs.com/",
   "frameworkDocumentationUrl": "https://elysiajs.com/at-glance.html"
 }
