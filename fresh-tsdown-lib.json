@@ -1,9 +1,9 @@
 {
   "generator": "fresh-tsdown-lib",
-  "size": 84067160,
+  "size": 84067588,
   "timing": {
-    "startTime": "2026-12-10T13:04:39.957Z",
-    "finishTime": "2026-12-10T13:04:47.002Z"
+    "startTime": "2026-12-11T13:44:30.017Z",
+    "finishTime": "2026-12-11T13:44:35.655Z"
   },
   "log": [
     "node@factory:/workspace$ bash -exc 'pnpm create tsdown@latest fresh-app --template=default\r",
@@ -13,7 +13,7 @@
     "+ pnpm create tsdown@latest fresh-app --template=default\r",
     "Packages are hard linked from the content-addressable store to the virtual store.\r",
     "  Content-addressable store is at: /pnpm-bin/store/v11\r",
-    "  Virtual store is at:             ../home/node/.cache/pnpm/dlx/9ef00e916b4900bad91073cb52e5d0d0/mxhkk54a-a/node_modules/.pnpm\r",
+    "  Virtual store is at:             ../home/node/.cache/pnpm/dlx/9ef00e916b4900bad91073cb52e5d0d0/mxj1f6o3-a/node_modules/.pnpm\r",
     "Packages: \u001b[32m+10\u001b[0m (100% downloaded)\r",
     "\u001b[32m↓↓↓↓↓↓↓↓↓↓\r",
     "\r",
@@ -31,10 +31,10 @@
     "\u001b[0mFor more information, visit: \u001b[4mhttps://tsdown.dev/\r",
     "\r",
     "\r",
-    "\u001b[0mDone in 676ms using pnpm v12.28.0\r",
+    "\u001b[0mDone in 876ms using pnpm v12.29.0\r",
     "+ cd fresh-app\r",
     "+ corepack use pnpm@latest\r",
-    "Installing pnpm@12.28.0 in the project...\r",
+    "Installing pnpm@12.29.0 in the project...\r",
     "\r",
     "Downloading @rolldown/binding-linux-x64-gnu@1.4.0: \u001b[96m9.97 MB\u001b[0m/\u001b[96m9.97 MB\u001b[0m, done\r",
     "Packages are hard linked from the content-addressable store to the virtual store.\r",
@@ -47,7 +47,10 @@
     "  tsdown  skills\r",
     "\r",
     "Run \"pnpm approve\" to review the packages awaiting approval.\r",
-    "Done in 938ms using pnpm v12.28.0\r",
+    "\r",
+    "\u001b[31m✗\u001b[0m 1 package is deprecated: \u001b[35mdts-resolver\u001b[0m@3.0.0 (see \"\u001b[36mpnpm audit deprecations\u001b[0m\")\r",
+    "\r",
+    "Done in 886ms using pnpm v12.29.0\r",
     "+ pnpm build\r",
     "$ tsdown\r",
     "\u001b[34mℹ\u001b[0m \u001b[34mtsdown v0.23.9\u001b[0m powered by \u001b[33mrolldown v1.4.0\r",
@@ -62,12 +65,12 @@
     "\u001b[34;24mℹ\u001b[0m \u001b[2mdist/\u001b[1;22mindex.mjs\u001b[0m    \u001b[2m0.07 kB\u001b[0m \u001b[2m│ gzip: 0.09 kB\r",
     "\u001b[34;22mℹ\u001b[0m \u001b[2mdist/\u001b[32;1;22mindex.d.mts\u001b[0m  \u001b[2m0.04 kB\u001b[0m \u001b[2m│ gzip: 0.06 kB\r",
     "\u001b[34;22mℹ\u001b[0m 2 files, total: 0.11 kB\r",
-    "\u001b[32m✔\u001b[0m Build complete in \u001b[32m120ms\r",
+    "\u001b[32m✔\u001b[0m Build complete in \u001b[32m150ms\r",
     "\u001b[0mFinished running generator.\r",
     "node@factory:/workspace$ \u001b[?2004h"
   ],
   "description": "Fresh TypeScript library, built with tsdown, automatically generated everyday with \"pnpm create tsdown@latest --template=default\"",
-  "buildUrl": "https://github.com/fresh-app/factory/actions/runs/48551447895",
+  "buildUrl": "https://github.com/fresh-app/factory/actions/runs/48794737590",
   "frameworkUrl": "https://tsdown.dev/",
   "frameworkDocumentationUrl": "https://tsdown.dev/guide/getting-started"
 }
