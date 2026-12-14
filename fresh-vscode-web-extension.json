@@ -1,9 +1,9 @@
 {
   "generator": "fresh-vscode-web-extension",
-  "size": 319783217,
+  "size": 319952438,
   "timing": {
-    "startTime": "2026-12-14T07:05:56.021Z",
-    "finishTime": "2026-12-14T07:07:18.357Z"
+    "startTime": "2026-12-14T12:32:47.012Z",
+    "finishTime": "2026-12-14T12:33:52.628Z"
   },
   "log": [
     "Preparing to unpack .../071-libmpg123-0_1.31.2-1+deb12u1_amd64.deb ...\r",
@@ -956,7 +956,7 @@
     "debconf: falling back to frontend: Teletype\r",
     "Processing triggers for libc-bin (2.36-9+deb12u14) ...\r",
     "\r",
-    "Done in 26.9s using pnpm v12.29.0\r",
+    "Done in 21.6s using pnpm v12.29.0\r",
     "+ mkdir -p yeoman_temp\r",
     "+ cd yeoman_temp\r",
     "+ pnpm init\r",
@@ -1004,7 +1004,7 @@
     "\u001b[36m  help: \u001b[0mRun \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.\r",
     "\r",
     "+ pnpm approve-builds --all\r",
-    "\u001b[90mnode_modules/.pnpm/yo@8.1.0_@types+node@26.6.12_mem-fs@6.1.1_@types+node@26.6.12__supports-color@9.4.0/node_modules/\u001b[0myo: Running postinstall script, done in 872ms\r",
+    "\u001b[90mnode_modules/.pnpm/yo@8.1.0_@types+node@26.6.12_mem-fs@6.1.1_@types+node@26.6.12__supports-color@9.4.0/node_modules/\u001b[0myo: Running postinstall script, done in 661ms\r",
     "Already up to date\r",
     "\r",
     "\u001b[32m✓\u001b[0m Lockfile passes supply-chain policies\r",
@@ -1013,7 +1013,7 @@
     "\u001b[32m✓\u001b[0m Lockfile passes supply-chain policies\r",
     "\u001b[90m·\u001b[0m Lockfile is up to date, resolution step is skipped\r",
     "\r",
-    "Done in 47ms using pnpm v12.29.0\r",
+    "Done in 36ms using pnpm v12.29.0\r",
     "+ pnpm add --global --allow-build=@playwright/browser-chromium @vscode/test-web\r",
     "Packages are hard linked from the content-addressable store to the virtual store.\r",
     "  Content-addressable store is at: /pnpm-bin/store/v11\r",
@@ -1026,7 +1026,7 @@
     "\r",
     "\u001b[32m✓\u001b[0m 1 dependency was built: \u001b[35m@playwright/browser-chromium\u001b[0m@1.66.0\r",
     "\r",
-    "Done in 10.2s using pnpm v12.29.0\r",
+    "Done in 8.7s using pnpm v12.29.0\r",
     "+ pnpm exec yo code --quick --extensionType=web --gitInit=false fresh-extension\r",
     "\r",
     "     _-----_     ╭──────────────────────────╮\r",
@@ -1063,7 +1063,7 @@
     "Running npm install for you to install the required dependencies.\r",
     "\u001b[1mnpm\u001b[0m \u001b[33mwarn\u001b[0m \u001b[94mdeprecated\u001b[0m glob@10.5.0: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me\r",
     "\r",
-    "added 389 packages, and audited 390 packages in 11s\r",
+    "added 389 packages, and audited 390 packages in 8s\r",
     "\r",
     "96 packages are looking for funding\r",
     "  run `npm fund` for details\r",
@@ -1108,15 +1108,15 @@
     "Serving local content /workspace/fresh-app at /static/mount\r",
     "Listening on http://localhost:3000\r",
     "Using ESM loader: \u001b[33mtrue\r",
-    "\u001b[0mGET /static/devextensions/package.nls.json \u001b[33m404\u001b[0m 118.844 ms - 9\r",
+    "\u001b[0mGET /static/devextensions/package.nls.json \u001b[33m404\u001b[0m 0.906 ms - 9\r",
     "Using ESM loader: \u001b[33mtrue\r",
-    "\u001b[0mGET /static/devextensions/package.nls.json \u001b[33m404\u001b[0m 0.681 ms - 9\r",
+    "\u001b[0mGET /static/devextensions/package.nls.json \u001b[33m404\u001b[0m 0.632 ms - 9\r",
     "Using ESM loader: \u001b[33mtrue\r",
-    "\u001b[0mGET /static/devextensions/package.nls.json \u001b[33m404\u001b[0m 0.605 ms - 9\r",
+    "\u001b[0mGET /static/devextensions/package.nls.json \u001b[33m404\u001b[0m 1.048 ms - 9\r",
     ""
   ],
   "description": "Fresh VS Code web extension, automatically generated everyday with \"yo code --extensionType=web\"",
-  "buildUrl": "https://github.com/fresh-app/factory/actions/runs/49232010657",
+  "buildUrl": "https://github.com/fresh-app/factory/actions/runs/49286230017",
   "frameworkUrl": "https://code.visualstudio.com/api",
   "frameworkDocumentationUrl": "https://code.visualstudio.com/api/extension-guides/web-extensions"
 }
