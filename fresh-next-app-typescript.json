@@ -1,9 +1,9 @@
 {
   "generator": "fresh-next-app-typescript",
-  "size": 468365134,
+  "size": 468376521,
   "timing": {
-    "startTime": "2026-12-14T05:54:49.886Z",
-    "finishTime": "2026-12-14T05:55:09.361Z"
+    "startTime": "2026-12-14T06:06:12.141Z",
+    "finishTime": "2026-12-14T06:06:34.001Z"
   },
   "log": [
     "node@factory:/workspace$ bash -exc 'pnpm create next-app fresh-app --app --eslint --import-alias \"@/*\" --src-dir --tailwind --typescript --yes\r",
@@ -13,7 +13,7 @@
     "+ pnpm create next-app fresh-app --app --eslint --import-alias '@/*' --src-dir --tailwind --typescript --yes\r",
     "Packages are hard linked from the content-addressable store to the virtual store.\r",
     "  Content-addressable store is at: /pnpm-bin/store/v11\r",
-    "  Virtual store is at:             ../home/node/.cache/pnpm/dlx/16089e3996737502da514b0b538dee76/mxmuyrye-a/node_modules/.pnpm\r",
+    "  Virtual store is at:             ../home/node/.cache/pnpm/dlx/16089e3996737502da514b0b538dee76/mxmvddgo-a/node_modules/.pnpm\r",
     "Packages: \u001b[32m+1\u001b[0m (100% downloaded)\r",
     "\u001b[32m↓\r",
     "\r",
@@ -53,7 +53,7 @@
     "\u001b[31m✗\u001b[0m 1 peer dependency has issues: \u001b[35meslint\u001b[0m (see \"\u001b[36mpnpm peers check\u001b[0m\")\r",
     "\u001b[90m·\u001b[0m 4 dependencies have newer versions: \u001b[35m@tailwindcss/turbopack\u001b[0m, \u001b[35m@types/node\u001b[0m, \u001b[35mtailwindcss\u001b[0m and 1 more (see \"\u001b[36mpnpm outdated\u001b[0m\")\r",
     "\r",
-    "Done in 2.5s using pnpm v12.29.0\r",
+    "Done in 3s using pnpm v12.29.0\r",
     "\r",
     "Generating route types...\r",
     "✓ Types generated successfully\r",
@@ -76,7 +76,7 @@
     "  \u001b[36mpnpm run dev\r",
     "\r",
     "\r",
-    "\u001b[0mDone in 3.8s using pnpm v12.29.0\r",
+    "\u001b[0mDone in 4.6s using pnpm v12.29.0\r",
     "+ cd fresh-app\r",
     "+ corepack use pnpm@latest\r",
     "Installing pnpm@12.29.0 in the project...\r",
@@ -86,7 +86,7 @@
     "+ pnpm build\r",
     "$ next build\r",
     "\u001b[38;2;173;127;168;1m▲ Next.js 16.5.1\u001b[0m (Turbopack)\r",
-    "\u001b[32;1m✓\u001b[0m Running next.config.ts took 31ms\r",
+    "\u001b[32;1m✓\u001b[0m Running next.config.ts took 30ms\r",
     "\u001b[35;1mAttention\u001b[0m: Next.js now collects completely anonymous telemetry regarding usage.\r",
     "This information is used to shape Next.js' roadmap and prioritize features.\r",
     "You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:\r",
@@ -96,10 +96,10 @@
     "- Partial Prefetching enabled\r",
     "\r",
     "\u001b[37;1m \u001b[0m Creating an optimized production build ...\r",
-    "\u001b[32;1m✓\u001b[0m Compiled successfully in 1895ms\r",
-    "\u001b[32;1m✓\u001b[0m Finished TypeScript in 1430ms    \r",
-    "\u001b[32;1m✓\u001b[0m Collecting page data using 3 workers in 368ms    \r",
-    "\u001b[32;1m✓\u001b[0m Generating static pages using 3 workers (4/4) in 121ms\r",
+    "\u001b[32;1m✓\u001b[0m Compiled successfully in 1866ms\r",
+    "\u001b[32;1m✓\u001b[0m Finished TypeScript in 1439ms    \r",
+    "\u001b[32;1m✓\u001b[0m Collecting page data using 3 workers in 358ms    \r",
+    "\u001b[32;1m✓\u001b[0m Generating static pages using 3 workers (4/4) in 133ms\r",
     "\u001b[32;1m✓\u001b[0m Finalizing page optimization in 12ms    \r",
     "\r",
     "\u001b[4mRoute (app)\r",
@@ -115,12 +115,12 @@
     "$ next start\r",
     "\u001b[38;2;173;127;168;1m▲ Next.js 16.5.1\r",
     "\u001b[0m- Local:         http://localhost:3000\r",
-    "- Network:       http://10.0.137.51:3000\r",
-    "\u001b[32;1m✓\u001b[0m Ready in 96ms\r",
-    "\u001b[32;1m✓\u001b[0m Running next.config.ts took 26ms\u001b[1B\u001b[34D"
+    "- Network:       http://10.1.0.68:3000\r",
+    "\u001b[32;1m✓\u001b[0m Ready in 101ms\r",
+    "\u001b[32;1m✓\u001b[0m Running next.config.ts took 33ms\u001b[1B\u001b[34D"
   ],
   "description": "Fresh Next app, automatically generated everyday with \"pnpm create next-app\"",
-  "buildUrl": "https://github.com/fresh-app/factory/actions/runs/49222724610",
+  "buildUrl": "https://github.com/fresh-app/factory/actions/runs/49223801761",
   "frameworkUrl": "https://nextjs.org/",
   "frameworkDocumentationUrl": "https://nextjs.org/docs"
 }
