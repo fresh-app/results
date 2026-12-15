@@ -1,15 +1,15 @@
 {
   "generator": "fresh-sveltekit-app-typescript",
-  "size": 138107131,
+  "size": 138115002,
   "timing": {
-    "startTime": "2026-12-14T12:30:21.606Z",
-    "finishTime": "2026-12-14T12:30:41.962Z"
+    "startTime": "2026-12-15T04:03:56.073Z",
+    "finishTime": "2026-12-15T04:04:13.961Z"
   },
   "log": [
     "node@factory:/workspace$ pnpm dlx sv create fresh-app --template=minimal --types=ts --no-add-ons --no-install\r",
     "Packages are hard linked from the content-addressable store to the virtual store.\r",
     "  Content-addressable store is at: /pnpm-bin/store/v11\r",
-    "  Virtual store is at:             ../home/node/.cache/pnpm/dlx/9b2eab7c3bb741b8ec8bd99fc6f76efc/mxn93exk-9/node_modules/.pnpm\r",
+    "  Virtual store is at:             ../home/node/.cache/pnpm/dlx/9b2eab7c3bb741b8ec8bd99fc6f76efc/mxo6fy1p-9/node_modules/.pnpm\r",
     "Packages: \u001b[32m+2\u001b[0m (100% downloaded)\r",
     "\u001b[32m↓↓\r",
     "\r",
@@ -41,7 +41,7 @@
     "└\u001b[0m  You're all set!\r",
     "\r",
     "\r",
-    "Done in 398ms using pnpm v12.29.0\r",
+    "Done in 424ms using pnpm v12.29.0\r",
     "node@factory:/workspace$ cd fresh-app\r",
     "node@factory:/workspace/fresh-app$ corepack use pnpm@latest\r",
     "Installing pnpm@12.29.0 in the project...\r",
@@ -56,7 +56,7 @@
     "✓\u001b[0m 1 project script ran: . prepare\r",
     "\u001b[90m·\u001b[0m 2 dependencies have newer versions: \u001b[35m@sveltejs/adapter-auto\u001b[0m and \u001b[35mtypescript\u001b[0m (see \"\u001b[36mpnpm outdated\u001b[0m\")\r",
     "\r",
-    "Done in 1.9s using pnpm v12.29.0\r",
+    "Done in 2s using pnpm v12.29.0\r",
     "node@factory:/workspace/fresh-app$ pnpm install\r",
     "Already up to date\r",
     "Done in 2ms using pnpm v12.29.0\r",
@@ -84,10 +84,10 @@
     "│\r",
     "└\u001b[0m  You're all set!\r",
     "\r",
-    "Done in 3.3s using pnpm v12.29.0\r",
+    "Done in 3.2s using pnpm v12.29.0\r",
     "node@factory:/workspace/fresh-app$ pnpm install\r",
     "Already up to date\r",
-    "Done in 2ms using pnpm v12.29.0\r",
+    "Done in 1ms using pnpm v12.29.0\r",
     "node@factory:/workspace/fresh-app$ pnpm build\r",
     "$ vite build\r",
     "cd /workspace/fresh-app\r",
@@ -106,7 +106,7 @@
     ".svelte-kit/output/server/\u001b[36;22mchunks/instance.js                 \u001b[39;1;2m132.75 kB\u001b[22m │ gzip: 35.48 kB │ map: 263.85 kB\r",
     ".svelte-kit/output/server/\u001b[36;22mchunks/internal.js                 \u001b[39;1;2m133.15 kB\u001b[22m │ gzip: 33.46 kB │ map: 285.97 kB\r",
     "\r",
-    "\u001b[32;22m✓ built in 107ms\r",
+    "\u001b[32;22m✓ built in 140ms\r",
     "\u001b[0mAnalysing routes\r",
     "Building app\r",
     "\u001b[36mvite v8.4.2 \u001b[32mbuilding client environment for production...\r",
@@ -126,7 +126,7 @@
     ".svelte-kit/output/client/\u001b[36;22m_app/immutable/chunks/DikhUFqo.js         \u001b[39;1;2m37.55 kB\u001b[22m │ gzip: 13.99 kB\r",
     ".svelte-kit/output/client/\u001b[36;22m_app/immutable/chunks/DtGaulay.js         \u001b[39;1;2m40.00 kB\u001b[22m │ gzip: 15.62 kB\r",
     "\r",
-    "\u001b[32;22m✓ built in 111ms\r",
+    "\u001b[32;22m✓ built in 155ms\r",
     "\r",
     "\u001b[0mRun \u001b[36;1mnpm run preview\u001b[0m to preview your production build locally.\r",
     "\r",
@@ -142,7 +142,7 @@
     "\u001b[0m"
   ],
   "description": "Fresh SvelteKit app, with TypeScript, automatically generated everyday with \"pnpm dlx sv create --template=minimal --types=ts\"",
-  "buildUrl": "https://github.com/fresh-app/factory/actions/runs/49286230017",
+  "buildUrl": "https://github.com/fresh-app/factory/actions/runs/49459762187",
   "frameworkUrl": "https://kit.svelte.dev/",
   "frameworkDocumentationUrl": "https://kit.svelte.dev/docs"
 }
