@@ -1,9 +1,9 @@
 {
   "generator": "fresh-rush-monorepo",
-  "size": 2162176,
+  "size": 2163515,
   "timing": {
-    "startTime": "2026-12-16T11:01:20.272Z",
-    "finishTime": "2026-12-16T11:01:28.825Z"
+    "startTime": "2026-12-17T04:42:14.659Z",
+    "finishTime": "2026-12-17T04:42:21.213Z"
   },
   "log": [
     "node@factory:/workspace$ bash -exc 'pnpm add --global @microsoft/rush\r",
@@ -24,7 +24,7 @@
     "\r",
     "\u001b[31m✗\u001b[0m 9 packages are deprecated: \u001b[35mdebuglog\u001b[0m@1.0.1, \u001b[35mglob\u001b[0m@7.2.3, \u001b[35mglob\u001b[0m@8.1.0 and 6 more\r",
     "\r",
-    "Done in 1.6s using pnpm v12.29.0\r",
+    "Done in 1.8s using pnpm v12.29.0\r",
     "+ mkdir fresh-app\r",
     "+ cd fresh-app\r",
     "+ rush init\r",
@@ -124,7 +124,7 @@
     "\u001b[0m   \u001b[33m│\u001b[0m                                                                   \u001b[33m│\r",
     "   ╰───────────────────────────────────────────────────────────────────╯\r",
     "\r",
-    "\u001b[0mDone in 467ms using pnpm v9.15.9\r",
+    "\u001b[0mDone in 406ms using pnpm v9.15.9\r",
     "\r",
     "Copying \"/workspace/fresh-app/common/temp/pnpm-lock.yaml\"\r",
     "  --> \"/workspace/fresh-app/common/config/rush/pnpm-lock.yaml\"\r",
@@ -133,12 +133,12 @@
     "\r",
     "Rush refreshed some files in the \"common/scripts\" folder.  Please commit this change to Git.\r",
     "\r",
-    "\u001b[32mRush update finished successfully. (2.59 seconds)\r",
+    "\u001b[32mRush update finished successfully. (2.58 seconds)\r",
     "\u001b[0mFinished running generator.\r",
     "node@factory:/workspace$ \u001b[?2004h"
   ],
   "description": "Fresh monorepo project, built with Rush, automatically generated everyday with \"rush init\"",
-  "buildUrl": "https://github.com/fresh-app/factory/actions/runs/49780787752",
+  "buildUrl": "https://github.com/fresh-app/factory/actions/runs/49977509898",
   "frameworkUrl": "https://rushjs.io/",
   "frameworkDocumentationUrl": "https://rushjs.io/pages/intro/welcome/"
 }
