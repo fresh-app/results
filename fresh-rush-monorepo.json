@@ -1,9 +1,9 @@
 {
   "generator": "fresh-rush-monorepo",
-  "size": 2161286,
+  "size": 2168715,
   "timing": {
-    "startTime": "2026-12-19T03:54:37.354Z",
-    "finishTime": "2026-12-19T03:54:45.629Z"
+    "startTime": "2026-12-20T03:45:12.240Z",
+    "finishTime": "2026-12-20T03:45:23.033Z"
   },
   "log": [
     "node@factory:/workspace$ bash -exc 'pnpm add --global @microsoft/rush\r",
@@ -20,16 +20,16 @@
     "\u001b[32m↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓+++\r",
     "\r",
     "\u001b[96mdependencies:\r",
-    "\u001b[32m+\u001b[0m @microsoft/rush \u001b[90m5.182.2\r",
+    "\u001b[32m+\u001b[0m @microsoft/rush \u001b[90m5.183.0\r",
     "\r",
     "\u001b[31m✗\u001b[0m 9 packages are deprecated: \u001b[35mdebuglog\u001b[0m@1.0.1, \u001b[35mglob\u001b[0m@7.2.3, \u001b[35mglob\u001b[0m@8.1.0 and 6 more\r",
     "\r",
-    "Done in 1.4s using pnpm v12.30.1\r",
+    "Done in 1.5s using pnpm v12.30.1\r",
     "+ mkdir fresh-app\r",
     "+ cd fresh-app\r",
     "+ rush init\r",
     "\r",
-    "\u001b[1mRush Multi-Project Build Tool 5.182.2\u001b[33m (unmanaged)\u001b[36;22m - https://rushjs.io\r",
+    "\u001b[1mRush Multi-Project Build Tool 5.183.0\u001b[33m (unmanaged)\u001b[36;22m - https://rushjs.io\r",
     "\u001b[0mNode.js version is 26.15.0 (LTS)\r",
     "\r",
     "Starting \"rush init\"\r",
@@ -58,7 +58,7 @@
     "Found configuration in /workspace/fresh-app/rush.json\r",
     "\r",
     "\r",
-    "\u001b[1mRush Multi-Project Build Tool 5.182.2\u001b[36;22m - https://rushjs.io\r",
+    "\u001b[1mRush Multi-Project Build Tool 5.183.0\u001b[36;22m - https://rushjs.io\r",
     "\u001b[0mNode.js version is 26.15.0 (LTS)\r",
     "\r",
     "\r",
@@ -124,7 +124,7 @@
     "\u001b[0m   \u001b[33m│\u001b[0m                                                                   \u001b[33m│\r",
     "   ╰───────────────────────────────────────────────────────────────────╯\r",
     "\r",
-    "\u001b[0mDone in 326ms using pnpm v9.15.9\r",
+    "\u001b[0mDone in 342ms using pnpm v9.15.9\r",
     "\r",
     "Copying \"/workspace/fresh-app/common/temp/pnpm-lock.yaml\"\r",
     "  --> \"/workspace/fresh-app/common/config/rush/pnpm-lock.yaml\"\r",
@@ -133,12 +133,12 @@
     "\r",
     "Rush refreshed some files in the \"common/scripts\" folder.  Please commit this change to Git.\r",
     "\r",
-    "\u001b[32mRush update finished successfully. (2.02 seconds)\r",
+    "\u001b[32mRush update finished successfully. (2.19 seconds)\r",
     "\u001b[0mFinished running generator.\r",
     "node@factory:/workspace$ \u001b[?2004h"
   ],
   "description": "Fresh monorepo project, built with Rush, automatically generated everyday with \"rush init\"",
-  "buildUrl": "https://github.com/fresh-app/factory/actions/runs/50440064483",
+  "buildUrl": "https://github.com/fresh-app/factory/actions/runs/50576825568",
   "frameworkUrl": "https://rushjs.io/",
   "frameworkDocumentationUrl": "https://rushjs.io/pages/intro/welcome/"
 }
