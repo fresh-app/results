@@ -1,15 +1,15 @@
 {
   "generator": "fresh-sveltekit-app-typescript",
-  "size": 139954552,
+  "size": 140561238,
   "timing": {
-    "startTime": "2026-12-19T03:57:34.934Z",
-    "finishTime": "2026-12-19T03:57:55.073Z"
+    "startTime": "2026-12-20T03:42:47.848Z",
+    "finishTime": "2026-12-20T03:43:05.111Z"
   },
   "log": [
     "node@factory:/workspace$ pnpm dlx sv create fresh-app --template=minimal --types=ts --no-add-ons --no-install\r",
     "Packages are hard linked from the content-addressable store to the virtual store.\r",
     "  Content-addressable store is at: /pnpm-bin/store/v11\r",
-    "  Virtual store is at:             ../home/node/.cache/pnpm/dlx/9b2eab7c3bb741b8ec8bd99fc6f76efc/mxtvz89e-9/node_modules/.pnpm\r",
+    "  Virtual store is at:             ../home/node/.cache/pnpm/dlx/9b2eab7c3bb741b8ec8bd99fc6f76efc/mxvaw3fe-9/node_modules/.pnpm\r",
     "Packages: \u001b[32m+2\u001b[0m (100% downloaded)\r",
     "\u001b[32m↓↓\r",
     "\r",
@@ -41,7 +41,7 @@
     "└\u001b[0m  You're all set!\r",
     "\r",
     "\r",
-    "Done in 502ms using pnpm v12.30.1\r",
+    "Done in 311ms using pnpm v12.30.1\r",
     "node@factory:/workspace$ cd fresh-app\r",
     "node@factory:/workspace/fresh-app$ corepack use pnpm@latest\r",
     "Installing pnpm@12.30.1 in the project...\r",
@@ -56,7 +56,7 @@
     "✓\u001b[0m 1 project script ran: . prepare\r",
     "\u001b[90m·\u001b[0m 2 dependencies have newer versions: \u001b[35m@sveltejs/adapter-auto\u001b[0m and \u001b[35mtypescript\u001b[0m (see \"\u001b[36mpnpm outdated\u001b[0m\")\r",
     "\r",
-    "Done in 1.3s using pnpm v12.30.1\r",
+    "Done in 957ms using pnpm v12.30.1\r",
     "node@factory:/workspace/fresh-app$ pnpm install\r",
     "Already up to date\r",
     "Done in 1ms using pnpm v12.30.1\r",
@@ -84,7 +84,7 @@
     "│\r",
     "└\u001b[0m  You're all set!\r",
     "\r",
-    "Done in 3.1s using pnpm v12.30.1\r",
+    "Done in 2.3s using pnpm v12.30.1\r",
     "node@factory:/workspace/fresh-app$ pnpm install\r",
     "Already up to date\r",
     "Done in 2ms using pnpm v12.30.1\r",
@@ -92,7 +92,7 @@
     "$ vite build\r",
     "cd /workspace/fresh-app\r",
     "\u001b[36mvite v8.4.4 \u001b[32mbuilding ssr environment for production...\r",
-    "\u001b[2m✓\u001b[0m 148 modules transformed.\r",
+    "✓\u001b[0m 148 modules transformed.\r",
     "computing gzip size...\r",
     "\u001b[2m.svelte-kit/output/server/\u001b[32;22m.vite/manifest.json                \u001b[39;1;2m  3.50 kB\u001b[22m │ gzip:  0.53 kB\r",
     ".svelte-kit/output/server/\u001b[36;22menv.js                             \u001b[39;1;2m  0.29 kB\u001b[22m │ gzip:  0.18 kB │ map:   0.57 kB\r",
@@ -106,7 +106,7 @@
     ".svelte-kit/output/server/\u001b[36;22mchunks/internal.js                 \u001b[39;1;2m132.84 kB\u001b[22m │ gzip: 33.41 kB │ map: 285.95 kB\r",
     ".svelte-kit/output/server/\u001b[36;22mchunks/instance.js                 \u001b[39;1;2m133.37 kB\u001b[22m │ gzip: 35.58 kB │ map: 265.00 kB\r",
     "\r",
-    "\u001b[32;22m✓ built in 147ms\r",
+    "\u001b[32;22m✓ built in 104ms\r",
     "\u001b[0mAnalysing routes\r",
     "Building app\r",
     "\u001b[36mvite v8.4.4 \u001b[32mbuilding client environment for production...\r",
@@ -126,7 +126,7 @@
     ".svelte-kit/output/client/\u001b[36;22m_app/immutable/chunks/Bn-cYTCF.js         \u001b[39;1;2m37.65 kB\u001b[22m │ gzip: 13.95 kB\r",
     ".svelte-kit/output/client/\u001b[36;22m_app/immutable/chunks/f11L0KxK.js         \u001b[39;1;2m38.29 kB\u001b[22m │ gzip: 14.94 kB\r",
     "\r",
-    "\u001b[32;22m✓ built in 141ms\r",
+    "\u001b[32;22m✓ built in 104ms\r",
     "\r",
     "\u001b[0mRun \u001b[36;1mnpm run preview\u001b[0m to preview your production build locally.\r",
     "\r",
@@ -142,7 +142,7 @@
     "\u001b[0m"
   ],
   "description": "Fresh SvelteKit app, with TypeScript, automatically generated everyday with \"pnpm dlx sv create --template=minimal --types=ts\"",
-  "buildUrl": "https://github.com/fresh-app/factory/actions/runs/50440064483",
+  "buildUrl": "https://github.com/fresh-app/factory/actions/runs/50576825568",
   "frameworkUrl": "https://kit.svelte.dev/",
   "frameworkDocumentationUrl": "https://kit.svelte.dev/docs"
 }
