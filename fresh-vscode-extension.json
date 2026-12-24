@@ -2,8 +2,8 @@
   "generator": "fresh-vscode-extension",
   "size": 65974154,
   "timing": {
-    "startTime": "2026-12-23T04:53:09.343Z",
-    "finishTime": "2026-12-23T04:53:24.418Z"
+    "startTime": "2026-12-24T04:56:05.222Z",
+    "finishTime": "2026-12-24T04:56:19.494Z"
   },
   "log": [
     "node@factory:/workspace$ bash -exc 'mkdir -p yeoman_temp\r",
@@ -63,7 +63,7 @@
     "\u001b[36m  help: \u001b[0mRun \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.\r",
     "\r",
     "+ pnpm approve-builds --all\r",
-    "\u001b[90mnode_modules/.pnpm/yo@8.1.0_@types+node@26.6.12_mem-fs@6.1.1_@types+node@26.6.12__supports-color@9.4.0/node_modules/\u001b[0myo: Running postinstall script, done in 1s\r",
+    "\u001b[90mnode_modules/.pnpm/yo@8.1.0_@types+node@26.6.12_mem-fs@6.1.1_@types+node@26.6.12__supports-color@9.4.0/node_modules/\u001b[0myo: Running postinstall script, done in 856ms\r",
     "Already up to date\r",
     "\r",
     "\u001b[32m✓\u001b[0m Lockfile passes supply-chain policies\r",
@@ -72,7 +72,7 @@
     "\u001b[32m✓\u001b[0m Lockfile passes supply-chain policies\r",
     "\u001b[90m·\u001b[0m Lockfile is up to date, resolution step is skipped\r",
     "\r",
-    "Done in 62ms using pnpm v12.30.1\r",
+    "Done in 48ms using pnpm v12.30.1\r",
     "+ pnpm exec yo code --quick --extensionType=ts --gitInit=false fresh-extension\r",
     "\r",
     "     _-----_     ╭──────────────────────────╮\r",
@@ -142,7 +142,7 @@
     "node@factory:/workspace$ \u001b[?2004h"
   ],
   "description": "Fresh VS Code extension, automatically generated everyday with \"yo code --extensionType=ts\"",
-  "buildUrl": "https://github.com/fresh-app/factory/actions/runs/51250308452",
+  "buildUrl": "https://github.com/fresh-app/factory/actions/runs/51512914044",
   "frameworkUrl": "https://code.visualstudio.com/api",
   "frameworkDocumentationUrl": "https://code.visualstudio.com/api/get-started/your-first-extension"
 }
