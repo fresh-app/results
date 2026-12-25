@@ -1,9 +1,9 @@
 {
   "generator": "fresh-vscode-web-extension",
-  "size": 326760953,
+  "size": 326766604,
   "timing": {
-    "startTime": "2026-12-24T04:58:54.805Z",
-    "finishTime": "2026-12-24T04:59:52.581Z"
+    "startTime": "2026-12-25T04:42:43.376Z",
+    "finishTime": "2026-12-25T04:43:41.543Z"
   },
   "log": [
     "Preparing to unpack .../071-libmpg123-0_1.31.2-1+deb12u1_amd64.deb ...\r",
@@ -956,7 +956,7 @@
     "debconf: falling back to frontend: Teletype\r",
     "Processing triggers for libc-bin (2.36-9+deb12u14) ...\r",
     "\r",
-    "Done in 18.6s using pnpm v12.30.1\r",
+    "Done in 19.6s using pnpm v12.30.1\r",
     "+ mkdir -p yeoman_temp\r",
     "+ cd yeoman_temp\r",
     "+ pnpm init\r",
@@ -1004,7 +1004,7 @@
     "\u001b[36m  help: \u001b[0mRun \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.\r",
     "\r",
     "+ pnpm approve-builds --all\r",
-    "\u001b[90mnode_modules/.pnpm/yo@8.1.0_@types+node@26.6.12_mem-fs@6.1.1_@types+node@26.6.12__supports-color@9.4.0/node_modules/\u001b[0myo: Running postinstall script, done in 636ms\r",
+    "\u001b[90mnode_modules/.pnpm/yo@8.1.0_@types+node@26.6.12_mem-fs@6.1.1_@types+node@26.6.12__supports-color@9.4.0/node_modules/\u001b[0myo: Running postinstall script, done in 644ms\r",
     "Already up to date\r",
     "\r",
     "\u001b[32m✓\u001b[0m Lockfile passes supply-chain policies\r",
@@ -1013,7 +1013,7 @@
     "\u001b[32m✓\u001b[0m Lockfile passes supply-chain policies\r",
     "\u001b[90m·\u001b[0m Lockfile is up to date, resolution step is skipped\r",
     "\r",
-    "Done in 32ms using pnpm v12.30.1\r",
+    "Done in 33ms using pnpm v12.30.1\r",
     "+ pnpm add --global --allow-build=@playwright/browser-chromium @vscode/test-web\r",
     "Packages are hard linked from the content-addressable store to the virtual store.\r",
     "  Content-addressable store is at: /pnpm-bin/store/v11\r",
@@ -1026,7 +1026,7 @@
     "\r",
     "\u001b[32m✓\u001b[0m 1 dependency was built: \u001b[35m@playwright/browser-chromium\u001b[0m@1.66.1\r",
     "\r",
-    "Done in 8.4s using pnpm v12.30.1\r",
+    "Done in 10.5s using pnpm v12.30.1\r",
     "+ pnpm exec yo code --quick --extensionType=web --gitInit=false fresh-extension\r",
     "\r",
     "     _-----_     ╭──────────────────────────╮\r",
@@ -1108,15 +1108,15 @@
     "Serving local content /workspace/fresh-app at /static/mount\r",
     "Listening on http://localhost:3000\r",
     "Using ESM loader: \u001b[33mtrue\r",
-    "\u001b[0mGET /static/devextensions/package.nls.json \u001b[33m404\u001b[0m 3.123 ms - 9\r",
+    "\u001b[0mGET /static/devextensions/package.nls.json \u001b[33m404\u001b[0m 1.230 ms - 9\r",
     "Using ESM loader: \u001b[33mtrue\r",
-    "\u001b[0mGET /static/devextensions/package.nls.json \u001b[33m404\u001b[0m 0.952 ms - 9\r",
+    "\u001b[0mGET /static/devextensions/package.nls.json \u001b[33m404\u001b[0m 0.371 ms - 9\r",
     "Using ESM loader: \u001b[33mtrue\r",
-    "\u001b[0mGET /static/devextensions/package.nls.json \u001b[33m404\u001b[0m 0.876 ms - 9\r",
+    "\u001b[0mGET /static/devextensions/package.nls.json \u001b[33m404\u001b[0m 0.924 ms - 9\r",
     ""
   ],
   "description": "Fresh VS Code web extension, automatically generated everyday with \"yo code --extensionType=web\"",
-  "buildUrl": "https://github.com/fresh-app/factory/actions/runs/51512914044",
+  "buildUrl": "https://github.com/fresh-app/factory/actions/runs/51726071368",
   "frameworkUrl": "https://code.visualstudio.com/api",
   "frameworkDocumentationUrl": "https://code.visualstudio.com/api/extension-guides/web-extensions"
 }
