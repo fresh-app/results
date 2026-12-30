@@ -1,9 +1,9 @@
 {
   "generator": "fresh-vscode-web-extension",
-  "size": 327507600,
+  "size": 327483666,
   "timing": {
-    "startTime": "2026-12-29T05:57:55.139Z",
-    "finishTime": "2026-12-29T05:58:51.188Z"
+    "startTime": "2026-12-30T04:59:15.579Z",
+    "finishTime": "2026-12-30T05:00:15.857Z"
   },
   "log": [
     "Preparing to unpack .../071-libmpg123-0_1.31.2-1+deb12u1_amd64.deb ...\r",
@@ -956,7 +956,7 @@
     "debconf: falling back to frontend: Teletype\r",
     "Processing triggers for libc-bin (2.36-9+deb12u14) ...\r",
     "\r",
-    "Done in 18.4s using pnpm v12.31.0\r",
+    "Done in 18.8s using pnpm v12.31.0\r",
     "+ mkdir -p yeoman_temp\r",
     "+ cd yeoman_temp\r",
     "+ pnpm init\r",
@@ -1004,7 +1004,7 @@
     "\u001b[36m  help: \u001b[0mRun \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.\r",
     "\r",
     "+ pnpm approve-builds --all\r",
-    "\u001b[90mnode_modules/.pnpm/yo@8.1.0_@types+node@26.6.12_mem-fs@6.1.1_@types+node@26.6.12__supports-color@9.4.0/node_modules/\u001b[0myo: Running postinstall script, done in 662ms\r",
+    "\u001b[90mnode_modules/.pnpm/yo@8.1.0_@types+node@26.6.12_mem-fs@6.1.1_@types+node@26.6.12__supports-color@9.4.0/node_modules/\u001b[0myo: Running postinstall script, done in 658ms\r",
     "Already up to date\r",
     "\r",
     "\u001b[32m✓\u001b[0m Lockfile passes supply-chain policies\r",
@@ -1026,7 +1026,7 @@
     "\r",
     "\u001b[32m✓\u001b[0m 1 dependency was built: \u001b[35m@playwright/browser-chromium\u001b[0m@1.66.1\r",
     "\r",
-    "Done in 8.5s using pnpm v12.31.0\r",
+    "Done in 10.2s using pnpm v12.31.0\r",
     "+ pnpm exec yo code --quick --extensionType=web --gitInit=false fresh-extension\r",
     "\r",
     "     _-----_     ╭──────────────────────────╮\r",
@@ -1108,15 +1108,15 @@
     "Serving local content /workspace/fresh-app at /static/mount\r",
     "Listening on http://localhost:3000\r",
     "Using ESM loader: \u001b[33mtrue\r",
-    "\u001b[0mGET /static/devextensions/package.nls.json \u001b[33m404\u001b[0m 3.506 ms - 9\r",
+    "\u001b[0mGET /static/devextensions/package.nls.json \u001b[33m404\u001b[0m 2.222 ms - 9\r",
     "Using ESM loader: \u001b[33mtrue\r",
-    "\u001b[0mGET /static/devextensions/package.nls.json \u001b[33m404\u001b[0m 0.649 ms - 9\r",
+    "\u001b[0mGET /static/devextensions/package.nls.json \u001b[33m404\u001b[0m 0.545 ms - 9\r",
     "Using ESM loader: \u001b[33mtrue\r",
-    "\u001b[0mGET /static/devextensions/package.nls.json \u001b[33m404\u001b[0m 0.670 ms - 9\r",
+    "\u001b[0mGET /static/devextensions/package.nls.json \u001b[33m404\u001b[0m 0.425 ms - 9\r",
     ""
   ],
   "description": "Fresh VS Code web extension, automatically generated everyday with \"yo code --extensionType=web\"",
-  "buildUrl": "https://github.com/fresh-app/factory/actions/runs/52460277963",
+  "buildUrl": "https://github.com/fresh-app/factory/actions/runs/52682854441",
   "frameworkUrl": "https://code.visualstudio.com/api",
   "frameworkDocumentationUrl": "https://code.visualstudio.com/api/extension-guides/web-extensions"
 }
