@@ -1,9 +1,9 @@
 {
   "generator": "fresh-playwright-project",
-  "size": 22349995,
+  "size": 22349939,
   "timing": {
-    "startTime": "2026-12-31T05:02:19.247Z",
-    "finishTime": "2026-12-31T05:03:25.058Z"
+    "startTime": "2027-01-01T05:25:36.329Z",
+    "finishTime": "2027-01-01T05:26:42.828Z"
   },
   "log": [
     "Selecting previously unselected package libx11-xcb1:amd64.\r",
@@ -136,8 +136,8 @@
     "Preparing to unpack .../077-librist4_0.2.7+dfsg-1_amd64.deb ...\r",
     "Unpacking librist4:amd64 (0.2.7+dfsg-1) ...\r",
     "Selecting previously unselected package libsrt1.5-gnutls:amd64.\r",
-    "Preparing to unpack .../078-libsrt1.5-gnutls_1.5.1-1+deb12u2_amd64.deb ...\r",
-    "Unpacking libsrt1.5-gnutls:amd64 (1.5.1-1+deb12u2) ...\r",
+    "Preparing to unpack .../078-libsrt1.5-gnutls_1.5.1-1+deb12u3_amd64.deb ...\r",
+    "Unpacking libsrt1.5-gnutls:amd64 (1.5.1-1+deb12u3) ...\r",
     "Selecting previously unselected package libssh-gcrypt-4:amd64.\r",
     "Preparing to unpack .../079-libssh-gcrypt-4_0.10.6-0+deb12u3_amd64.deb ...\r",
     "Unpacking libssh-gcrypt-4:amd64 (0.10.6-0+deb12u3) ...\r",
@@ -869,7 +869,7 @@
     "Setting up librubberband2:amd64 (3.1.2+dfsg0-1) ...\r",
     "Setting up libxcb-dri2-0:amd64 (1.15-1) ...\r",
     "Setting up libvidstab1.1:amd64 (1.1.0-2+b1) ...\r",
-    "Setting up libsrt1.5-gnutls:amd64 (1.5.1-1+deb12u2) ...\r",
+    "Setting up libsrt1.5-gnutls:amd64 (1.5.1-1+deb12u3) ...\r",
     "Setting up libtag1v5:amd64 (1.13-2+deb12u1) ...\r",
     "Setting up libdv4:amd64 (1.0.0-15) ...\r",
     "Setting up fonts-ipafont-gothic (00303-23) ...\r",
@@ -1082,7 +1082,7 @@
     "+ pnpm playwright test\r",
     "\r",
     "\u001b[2mRunning \u001b[0m6\u001b[2m tests using \u001b[0m2\u001b[2m workers\r",
-    "\u001b[32;22m  6 passed\u001b[39;2m (8.3s)\r",
+    "\u001b[32;22m  6 passed\u001b[39;2m (6.3s)\r",
     "\u001b[0mFinished running generator.\r",
     "node@factory:/workspace$ cd /workspace/fresh-app/playwright-report\r",
     "node@factory:/workspace/fresh-app/playwright-report$ http-server\r",
@@ -1102,16 +1102,16 @@
     "\r",
     "\u001b[33mAvailable on:\r",
     "\u001b[0m  http://127.0.0.1:\u001b[32m8080\r",
-    "\u001b[0m  http://10.1.0.150:\u001b[32m8080\r",
+    "\u001b[0m  http://10.1.0.187:\u001b[32m8080\r",
     "\u001b[0m  http://172.17.0.1:\u001b[32m8080\r",
     "\u001b[0mHit CTRL-C to stop the server\r",
     "\r",
-    "[2026-12-31T05:03:20.098Z]  \"\u001b[36mGET\u001b[0m \u001b[36m/\u001b[0m\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.7778.96 Safari/537.36\"\r",
-    "[2026-12-31T05:03:20.781Z]  \"\u001b[36mGET\u001b[0m \u001b[36m/\u001b[0m\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.7778.96 Safari/537.36\"\r",
+    "[2027-01-01T05:26:37.951Z]  \"\u001b[36mGET\u001b[0m \u001b[36m/\u001b[0m\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.7778.96 Safari/537.36\"\r",
+    "[2027-01-01T05:26:38.567Z]  \"\u001b[36mGET\u001b[0m \u001b[36m/\u001b[0m\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.7778.96 Safari/537.36\"\r",
     ""
   ],
   "description": "Fresh Playwright Test project with TypeScript, automatically generated everyday with \"pnpm create playwright\"",
-  "buildUrl": "https://github.com/fresh-app/factory/actions/runs/52905263140",
+  "buildUrl": "https://github.com/fresh-app/factory/actions/runs/53094094119",
   "frameworkUrl": "https://playwright.dev/",
   "frameworkDocumentationUrl": "https://playwright.dev/docs/intro"
 }
